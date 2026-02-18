@@ -1,6 +1,6 @@
 <?php
 /**
- * Custom Category Template
+ * Custom Category Template for Aspire Wealth Group
  * Forces the WordPress loop to respect the category archive
  */
 get_header(); ?>
